@@ -1,35 +1,54 @@
 # ICIK Robot Connectors
 
-**Different robots. Shared intelligence.**
+**Community robotics connectors / Connecteurs robotiques communautaires**
 
-An Icikonshop Robotics initiative.
+[English](#english) · [Français](#français)
 
-## Vision / Notre vision
+## English
 
-Build a community around interoperable robotics and future integrations with ICIK Robot Brain.
+An Icikonshop Robotics initiative supporting future interoperability.
 
-Fédérer une communauté de développeurs, chercheurs et fabricants autour de connecteurs permettant au cerveau numérique ICIK de communiquer avec des robots compatibles.
+### Planned scope
 
-## Planned scope / Périmètre envisagé
+Authorized manufacturer adapters, capability discovery, permissions, simulation and community review. Hardware safety remains independent of AI and connectors.
 
-- Robot and service adapters using authorized manufacturer interfaces.
-- Capability discovery, versioned interfaces and permission boundaries.
-- Simulated robots, synthetic fixtures and compatibility tests.
-- Community contribution guidelines and connector review procedures.
-- Independent hardware safety controls and revocable permissions.
+### Participation and status
+
+Propose requirements through [GitHub Issues](https://github.com/Icikonshop/icik-robot-connectors/issues). Use synthetic data; do not disclose credentials, personal information or proprietary third-party code. Physical integration requires explicit authorization and independent safety controls.
+
+Early-stage public presentation. No operational connector or confirmed manufacturer partnership. Licensing remains under review; no open-source license is granted.
+
+## Français
+
+Une initiative d'Icikonshop Robotics pour la future interopérabilité.
+
+### Périmètre envisagé
+
+Adaptateurs fabricants autorisés, découverte des capacités, permissions, simulation et revue communautaire. La sécurité matérielle reste indépendante de l'IA et des connecteurs.
+
+### Participation et statut
+
+Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-robot-connectors/issues). Utilisez des données fictives ; ne divulguez ni identifiants, ni données personnelles, ni code propriétaire tiers. L'intégration physique exige une autorisation explicite et des contrôles de sécurité indépendants.
+
+Présentation publique en phase initiale. Aucun connecteur opérationnel ni partenariat fabricant confirmé. Les licences restent en étude ; aucune licence open source n'est accordée.
 
 ## Related projects / Projets associés
 
-- [Robot Brain SDK](https://github.com/Icikonshop/icik-robot-brain-sdk)
-- [Robot Brain API](https://github.com/Icikonshop/icik-robot-brain-api)
-- [Robot Brain Package](https://github.com/Icikonshop/icik-robot-brain-package)
+- [icik-robot-brain-sdk](https://github.com/Icikonshop/icik-robot-brain-sdk)
+- [icik-robot-brain-api](https://github.com/Icikonshop/icik-robot-brain-api)
+- [icik-robot-brain-package](https://github.com/Icikonshop/icik-robot-brain-package)
+- [icik-robot-connectors-registry](https://github.com/Icikonshop/icik-robot-connectors-registry)
+- [ICIK Robotics Community](https://github.com/Icikonshop/icik-robotics-community)
 
-## Get involved / Participer
+## Community documents / Documents communautaires
 
-Share integration ideas, supported interfaces and requirements through GitHub Issues. Do not submit secrets, personal data or proprietary third-party code. Respect manufacturer terms and intellectual property. Contributions involving physical actions will require sandbox testing and safety review.
+- [CONTRIBUTING](https://github.com/Icikonshop/icik-robotics-community/blob/main/CONTRIBUTING.md)
+- [CODE_OF_CONDUCT](https://github.com/Icikonshop/icik-robotics-community/blob/main/CODE_OF_CONDUCT.md)
+- [SECURITY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SECURITY.md)
+- [GOVERNANCE](https://github.com/Icikonshop/icik-robotics-community/blob/main/GOVERNANCE.md)
+- [LICENSING](https://github.com/Icikonshop/icik-robotics-community/blob/main/LICENSING.md)
+- [ROADMAP](https://github.com/Icikonshop/icik-robotics-community/blob/main/ROADMAP.md)
+- [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
+- [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
 
-## Status and licensing / Statut et licence
-
-Early-stage public presentation. No functional connector, certified compatibility or manufacturer partnership is announced. Software licensing remains under review; no open-source license is granted by this presentation.
-
-© 2026 Icikonshop SASU. All rights reserved.
+© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
