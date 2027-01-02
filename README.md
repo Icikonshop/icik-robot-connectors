@@ -1,5 +1,7 @@
 # ICIK Robot Connectors
 
+![Concept illustration — not a real product or certification](assets/connectors-hero.png)
+
 **Community robotics connectors / Connecteurs robotiques communautaires**
 
 [English](#english) · [Français](#français)
@@ -32,6 +34,21 @@ Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-
 
 Présentation publique en phase initiale. Aucun connecteur opérationnel ni partenariat fabricant confirmé. Les licences restent en étude ; aucune licence open source n'est accordée.
 
+## Prototype / Brouillon v0.1.0
+
+Draft v0.1.0 adds a read-only in-process fictional connector, metadata schema, explicit capability grants and default refusal. The fixture records only local synthetic tests; this is not manufacturer evidence, authorization or physical compatibility.
+
+Le brouillon v0.1.0 ajoute un connecteur fictif en lecture seule, un schéma de métadonnées, des capacités explicitement accordées et un refus par défaut. La fiche consigne uniquement des tests fictifs locaux ; ni approbation fabricant, ni autorisation ni compatibilité physique.
+
+Use an isolated Python environment / Utiliser un environnement Python isolé :
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+[Local licensing / Licences](LICENSING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+
 ## Related projects / Projets associés
 
 - [icik-robot-brain-sdk](https://github.com/Icikonshop/icik-robot-brain-sdk)
@@ -51,4 +68,4 @@ Présentation publique en phase initiale. Aucun connecteur opérationnel ni part
 - [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
 - [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
 
-© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
+© 2026–2027 Icikonshop SASU. See / Voir [LICENSING.md](LICENSING.md).
